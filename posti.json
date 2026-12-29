@@ -1,0 +1,3260 @@
+[
+ {
+  "id": "almeria_alcazaba",
+  "nome": "Alcazaba",
+  "tipo": "altro",
+  "icona": "✨",
+  "tipi": [
+   "altro"
+  ],
+  "zona": "Almería",
+  "lat": 36.840914,
+  "lon": -2.471345,
+  "osm": "https://www.openstreetmap.org/way/27018547"
+ },
+ {
+  "id": "almeria_catedral_de_la_encarnacion",
+  "nome": "Catedral de la Encarnación",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Almería",
+  "lat": 36.838034,
+  "lon": -2.46721,
+  "osm": "https://www.openstreetmap.org/relation/3870268"
+ },
+ {
+  "id": "almeria_museo_de_almeria",
+  "nome": "Museo de Almería",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Almería",
+  "lat": 36.838587,
+  "lon": -2.455646,
+  "osm": "https://www.openstreetmap.org/way/592738080"
+ },
+ {
+  "id": "almeria_cable_ingles",
+  "nome": "Cable Inglés",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Almería",
+  "lat": 36.833366,
+  "lon": -2.461411,
+  "osm": "https://www.openstreetmap.org/way/189537767"
+ },
+ {
+  "id": "almeria_centro_storico_e_mercado_central",
+  "nome": "Centro storico e Mercado Central",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Almería",
+  "lat": 36.884377,
+  "lon": -2.435858,
+  "osm": "https://www.openstreetmap.org/relation/20575690"
+ },
+ {
+  "id": "almeria_cerro_de_san_cristobal",
+  "nome": "Cerro de San Cristóbal",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Almería",
+  "lat": 36.842706,
+  "lon": -2.493973,
+  "osm": "https://www.openstreetmap.org/node/1242378377"
+ },
+ {
+  "id": "almeria_faro_de_cabo_de_gata_e_arrecife_de_las_sirenas",
+  "nome": "Faro de Cabo de Gata e Arrecife de las Sirenas",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Almería",
+  "lat": 36.721654,
+  "lon": -2.19288,
+  "osm": "https://www.openstreetmap.org/node/289356575"
+ },
+ {
+  "id": "almeria_las_salinas",
+  "nome": "Las Salinas",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Almería",
+  "lat": 36.750872,
+  "lon": -2.217684,
+  "osm": "https://www.openstreetmap.org/node/11987463764"
+ },
+ {
+  "id": "almeria_rodalquilar_e_le_miniere_d_oro",
+  "nome": "Rodalquilar e le miniere d'oro",
+  "tipo": "altro",
+  "icona": "✨",
+  "tipi": [
+   "altro"
+  ],
+  "zona": "Almería",
+  "lat": 36.851714,
+  "lon": -2.045685,
+  "osm": "https://www.openstreetmap.org/way/1293627102"
+ },
+ {
+  "id": "almeria_cortijo_del_fraile",
+  "nome": "Cortijo del Fraile",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Almería",
+  "lat": 36.865565,
+  "lon": -2.074837,
+  "osm": "https://www.openstreetmap.org/way/41251365"
+ },
+ {
+  "id": "almeria_atalaya_e_plaza_del_mercado",
+  "nome": "Atalaya e Plaza del Mercado",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Almería",
+  "lat": 36.968622,
+  "lon": -2.205823,
+  "osm": "https://www.openstreetmap.org/way/262731568"
+ },
+ {
+  "id": "almeria_huebro",
+  "nome": "Huebro",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Almería",
+  "lat": 36.98704,
+  "lon": -2.222712,
+  "osm": "https://www.openstreetmap.org/node/567585449"
+ },
+ {
+  "id": "almeria_oasys_minihollywood",
+  "nome": "Oasys MiniHollywood",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Almería",
+  "lat": 37.018021,
+  "lon": -2.430233,
+  "osm": "https://www.openstreetmap.org/relation/17832950"
+ },
+ {
+  "id": "almeria_fort_bravo_texas_hollywood",
+  "nome": "Fort Bravo / Texas Hollywood",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Almería",
+  "lat": 37.04762,
+  "lon": -2.421017,
+  "osm": "https://www.openstreetmap.org/way/272189778"
+ },
+ {
+  "id": "almeria_western_leone",
+  "nome": "Western Leone",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Almería",
+  "lat": 37.032528,
+  "lon": -2.446345,
+  "osm": "https://www.openstreetmap.org/way/272189779"
+ },
+ {
+  "id": "almeria_il_deserto_e_il_castello_di_tabernas",
+  "nome": "Il deserto e il castello di Tabernas",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Almería",
+  "lat": 37.067551,
+  "lon": -2.52947,
+  "osm": "https://www.openstreetmap.org/way/94746993"
+ },
+ {
+  "id": "almeria_cuevas_de_sorbas",
+  "nome": "Cuevas de Sorbas",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Almería",
+  "lat": 37.092083,
+  "lon": -2.107449,
+  "osm": "https://www.openstreetmap.org/node/5271843572"
+ },
+ {
+  "id": "almeria_mojacar_pueblo",
+  "nome": "Mojácar Pueblo",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Almería",
+  "lat": 37.140768,
+  "lon": -1.85142,
+  "osm": "https://www.openstreetmap.org/way/130912411"
+ },
+ {
+  "id": "almeria_mojacar_playa",
+  "nome": "Mojácar Playa",
+  "tipo": "spiaggia",
+  "icona": "🏖️",
+  "tipi": [
+   "spiaggia"
+  ],
+  "zona": "Almería",
+  "lat": 37.117961,
+  "lon": -1.838831,
+  "osm": "https://www.openstreetmap.org/node/155634132"
+ },
+ {
+  "id": "almeria_verso_macenas_e_sopalmo",
+  "nome": "Verso Macenas e Sopalmo",
+  "tipo": "spiaggia",
+  "icona": "🏖️",
+  "tipi": [
+   "spiaggia"
+  ],
+  "zona": "Almería",
+  "lat": 37.079697,
+  "lon": -1.850363,
+  "osm": "https://www.openstreetmap.org/way/659792629"
+ },
+ {
+  "id": "cadice_cattedrale",
+  "nome": "Cattedrale",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Cadice",
+  "lat": 36.528952,
+  "lon": -6.295318,
+  "osm": "https://www.openstreetmap.org/way/66648047"
+ },
+ {
+  "id": "cadice_torre_tavira_e_camera_oscura",
+  "nome": "Torre Tavira e camera oscura",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Cadice",
+  "lat": 36.531957,
+  "lon": -6.2984,
+  "osm": "https://www.openstreetmap.org/way/422925695"
+ },
+ {
+  "id": "cadice_museo_de_cadiz",
+  "nome": "Museo de Cádiz",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Cadice",
+  "lat": 36.534922,
+  "lon": -6.296433,
+  "osm": "https://www.openstreetmap.org/way/139916007"
+ },
+ {
+  "id": "cadice_yacimiento_gadir",
+  "nome": "Yacimiento Gadir",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Cadice",
+  "lat": 36.53218,
+  "lon": -6.29794,
+  "osm": "https://www.openstreetmap.org/node/6693416351"
+ },
+ {
+  "id": "cadice_teatro_romano",
+  "nome": "Teatro Romano",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Cadice",
+  "lat": 36.528264,
+  "lon": -6.29367,
+  "osm": "https://www.openstreetmap.org/way/92012706"
+ },
+ {
+  "id": "cadice_la_caleta_e_i_due_castelli",
+  "nome": "La Caleta e i due castelli",
+  "tipo": "spiaggia",
+  "icona": "🏖️",
+  "tipi": [
+   "spiaggia"
+  ],
+  "zona": "Cadice",
+  "lat": 36.528477,
+  "lon": -6.306497,
+  "osm": "https://www.openstreetmap.org/relation/12380331"
+ },
+ {
+  "id": "cadice_oratorio_de_san_felipe_neri",
+  "nome": "Oratorio de San Felipe Neri",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Cadice",
+  "lat": 36.532856,
+  "lon": -6.299798,
+  "osm": "https://www.openstreetmap.org/way/141200818"
+ },
+ {
+  "id": "cadice_oratorio_de_la_santa_cueva",
+  "nome": "Oratorio de la Santa Cueva",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Cadice",
+  "lat": 36.533355,
+  "lon": -6.295314,
+  "osm": "https://www.openstreetmap.org/way/543901499"
+ },
+ {
+  "id": "cadice_mercado_central",
+  "nome": "Mercado Central",
+  "tipo": "mercato",
+  "icona": "🛒",
+  "tipi": [
+   "mercato"
+  ],
+  "zona": "Cadice",
+  "lat": 36.530413,
+  "lon": -6.29821,
+  "osm": "https://www.openstreetmap.org/way/23963442"
+ },
+ {
+  "id": "cadice_parque_genoves_e_alameda_apodaca",
+  "nome": "Parque Genovés e Alameda Apodaca",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Cadice",
+  "lat": 36.535744,
+  "lon": -6.304335,
+  "osm": "https://www.openstreetmap.org/way/23950360"
+ },
+ {
+  "id": "cadice_le_bodegas_dello_sherry",
+  "nome": "Le bodegas dello sherry",
+  "tipo": "cantina",
+  "icona": "🍷",
+  "tipi": [
+   "cantina"
+  ],
+  "zona": "Cadice",
+  "lat": 36.680899,
+  "lon": -6.14314,
+  "osm": "https://www.openstreetmap.org/way/184309421"
+ },
+ {
+  "id": "cadice_alcazar",
+  "nome": "Alcázar",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cadice",
+  "lat": 36.680769,
+  "lon": -6.139869,
+  "osm": "https://www.openstreetmap.org/way/323686138"
+ },
+ {
+  "id": "cadice_cattedrale_2",
+  "nome": "Cattedrale",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Cadice",
+  "lat": 36.681911,
+  "lon": -6.140936,
+  "osm": "https://www.openstreetmap.org/relation/16822513"
+ },
+ {
+  "id": "cadice_tabancos_e_flamenco",
+  "nome": "Tabancos e flamenco",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Cadice",
+  "lat": 36.68283,
+  "lon": -6.136203,
+  "osm": "https://www.openstreetmap.org/node/3359854330"
+ },
+ {
+  "id": "cadice_cartuja_de_santa_maria_de_la_defension",
+  "nome": "Cartuja de Santa María de la Defensión",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Cadice",
+  "lat": 36.65431,
+  "lon": -6.092872,
+  "osm": "https://www.openstreetmap.org/way/1315965805"
+ },
+ {
+  "id": "cadice_bajo_de_guia",
+  "nome": "Bajo de Guía",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Cadice",
+  "lat": 36.788167,
+  "lon": -6.352654,
+  "osm": "https://www.openstreetmap.org/way/1448043914"
+ },
+ {
+  "id": "cadice_bodegas_barbadillo_e_museo_de_la_manzanilla",
+  "nome": "Bodegas Barbadillo e Museo de la Manzanilla",
+  "tipo": "cantina",
+  "icona": "🍷",
+  "tipi": [
+   "cantina"
+  ],
+  "zona": "Cadice",
+  "lat": 36.777608,
+  "lon": -6.347827,
+  "osm": "https://www.openstreetmap.org/way/687831361"
+ },
+ {
+  "id": "cadice_barrio_alto",
+  "nome": "Barrio Alto",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Cadice",
+  "lat": 36.777911,
+  "lon": -6.349195,
+  "osm": "https://www.openstreetmap.org/way/482006633"
+ },
+ {
+  "id": "cadice_donana_dal_fiume",
+  "nome": "Doñana dal fiume",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Cadice",
+  "lat": 36.788503,
+  "lon": -6.352415,
+  "osm": "https://www.openstreetmap.org/node/14014356487"
+ },
+ {
+  "id": "cadice_castillo_de_san_marcos",
+  "nome": "Castillo de San Marcos",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cadice",
+  "lat": 36.59642,
+  "lon": -6.226623,
+  "osm": "https://www.openstreetmap.org/way/93308774"
+ },
+ {
+  "id": "cadice_bodegas_osborne",
+  "nome": "Bodegas Osborne",
+  "tipo": "cantina",
+  "icona": "🍷",
+  "tipi": [
+   "cantina"
+  ],
+  "zona": "Cadice",
+  "lat": 36.610231,
+  "lon": -6.212556,
+  "osm": "https://www.openstreetmap.org/way/1411638448"
+ },
+ {
+  "id": "cadice_centro_murato",
+  "nome": "Centro murato",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Cadice",
+  "lat": 36.253607,
+  "lon": -5.962731,
+  "osm": "https://www.openstreetmap.org/way/123476546"
+ },
+ {
+  "id": "cadice_castillo_de_vejer",
+  "nome": "Castillo de Vejer",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cadice",
+  "lat": 36.252795,
+  "lon": -5.963537,
+  "osm": "https://www.openstreetmap.org/relation/14594695"
+ },
+ {
+  "id": "cadice_la_cobijada_e_i_miradores",
+  "nome": "La Cobijada e i miradores",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Cadice",
+  "lat": 36.252432,
+  "lon": -5.964317,
+  "osm": "https://www.openstreetmap.org/node/2876139241"
+ },
+ {
+  "id": "cadice_l_almadraba_e_il_museo_del_atun",
+  "nome": "L'almadraba e il Museo del Atún",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Cadice",
+  "lat": 36.203275,
+  "lon": -5.927766,
+  "osm": "https://www.openstreetmap.org/node/9917385855"
+ },
+ {
+  "id": "cadice_canos_de_meca_e_capo_trafalgar",
+  "nome": "Caños de Meca e capo Trafalgar",
+  "tipo": "spiaggia",
+  "icona": "🏖️",
+  "tipi": [
+   "spiaggia"
+  ],
+  "zona": "Cadice",
+  "lat": 36.182906,
+  "lon": -6.035106,
+  "osm": "https://www.openstreetmap.org/way/281568155"
+ },
+ {
+  "id": "cadice_baelo_claudia",
+  "nome": "Baelo Claudia",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Cadice",
+  "lat": 36.089608,
+  "lon": -5.774547,
+  "osm": "https://www.openstreetmap.org/way/222817593"
+ },
+ {
+  "id": "cadice_duna_di_bolonia",
+  "nome": "Duna di Bolonia",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Cadice",
+  "lat": 36.088816,
+  "lon": -5.787389,
+  "osm": "https://www.openstreetmap.org/node/4111756023"
+ },
+ {
+  "id": "cadice_castillo_de_guzman_el_bueno",
+  "nome": "Castillo de Guzmán el Bueno",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cadice",
+  "lat": 36.011678,
+  "lon": -5.60281,
+  "osm": "https://www.openstreetmap.org/way/79620499"
+ },
+ {
+  "id": "cadice_kitesurf_e_windsurf",
+  "nome": "Kitesurf e windsurf",
+  "tipo": "altro",
+  "icona": "✨",
+  "tipi": [
+   "altro"
+  ],
+  "zona": "Cadice",
+  "lat": 36.06312,
+  "lon": -5.679452,
+  "osm": "https://www.openstreetmap.org/way/186110526"
+ },
+ {
+  "id": "cadice_mirador_del_estrecho",
+  "nome": "Mirador del Estrecho",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Cadice",
+  "lat": 36.053784,
+  "lon": -5.550426,
+  "osm": "https://www.openstreetmap.org/way/1367079130"
+ },
+ {
+  "id": "cadice_upper_rock_nature_reserve",
+  "nome": "Upper Rock Nature Reserve",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Cadice",
+  "lat": 36.13269,
+  "lon": -5.345909,
+  "osm": "https://www.openstreetmap.org/relation/5328819"
+ },
+ {
+  "id": "cadice_europa_point",
+  "nome": "Europa Point",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Cadice",
+  "lat": 36.109795,
+  "lon": -5.34594,
+  "osm": "https://www.openstreetmap.org/relation/3456296"
+ },
+ {
+  "id": "cadice_main_street_e_casemates_square",
+  "nome": "Main Street e Casemates Square",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Cadice",
+  "lat": 36.145081,
+  "lon": -5.353075,
+  "osm": "https://www.openstreetmap.org/node/8809108807"
+ },
+ {
+  "id": "cordova_mezquita_cattedrale",
+  "nome": "Mezquita-Cattedrale",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Cordova",
+  "lat": 37.879026,
+  "lon": -4.779453,
+  "osm": "https://www.openstreetmap.org/relation/12617845"
+ },
+ {
+  "id": "cordova_campanile_torre_campanario",
+  "nome": "Campanile (Torre Campanario)",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Cordova",
+  "lat": 37.879548,
+  "lon": -4.780325,
+  "osm": "https://www.openstreetmap.org/way/282228343"
+ },
+ {
+  "id": "cordova_el_alma_de_cordoba",
+  "nome": "El Alma de Córdoba",
+  "tipo": "altro",
+  "icona": "✨",
+  "tipi": [
+   "altro"
+  ],
+  "zona": "Cordova",
+  "lat": 37.879026,
+  "lon": -4.779453,
+  "osm": "https://www.openstreetmap.org/relation/12617845"
+ },
+ {
+  "id": "cordova_alcazar_de_los_reyes_cristianos",
+  "nome": "Alcázar de los Reyes Cristianos",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cordova",
+  "lat": 37.875233,
+  "lon": -4.783057,
+  "osm": "https://www.openstreetmap.org/way/96729052"
+ },
+ {
+  "id": "cordova_banos_del_alcazar_califal",
+  "nome": "Baños del Alcázar Califal",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Cordova",
+  "lat": 37.877912,
+  "lon": -4.782281,
+  "osm": "https://www.openstreetmap.org/way/210979919"
+ },
+ {
+  "id": "cordova_sinagoga",
+  "nome": "Sinagoga",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Cordova",
+  "lat": 37.87981,
+  "lon": -4.783384,
+  "osm": "https://www.openstreetmap.org/node/12895519478"
+ },
+ {
+  "id": "cordova_ponte_romano",
+  "nome": "Ponte romano",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cordova",
+  "lat": 37.876647,
+  "lon": -4.777962,
+  "osm": "https://www.openstreetmap.org/way/403272673"
+ },
+ {
+  "id": "cordova_torre_de_la_calahorra",
+  "nome": "Torre de la Calahorra",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Cordova",
+  "lat": 37.875627,
+  "lon": -4.77659,
+  "osm": "https://www.openstreetmap.org/way/94126687"
+ },
+ {
+  "id": "cordova_juderia_e_calleja_de_las_flores",
+  "nome": "Judería e Calleja de las Flores",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Cordova",
+  "lat": 37.880353,
+  "lon": -4.779618,
+  "osm": "https://www.openstreetmap.org/way/101324787"
+ },
+ {
+  "id": "cordova_zoco_municipal",
+  "nome": "Zoco Municipal",
+  "tipo": "mercato",
+  "icona": "🛒",
+  "tipi": [
+   "mercato"
+  ],
+  "zona": "Cordova",
+  "lat": 37.879609,
+  "lon": -4.783081,
+  "osm": "https://www.openstreetmap.org/node/3367825722"
+ },
+ {
+  "id": "cordova_museo_julio_romero_de_torres",
+  "nome": "Museo Julio Romero de Torres",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Cordova",
+  "lat": 37.88124,
+  "lon": -4.774591,
+  "osm": "https://www.openstreetmap.org/node/12960998347"
+ },
+ {
+  "id": "cordova_museo_de_bellas_artes",
+  "nome": "Museo de Bellas Artes",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Cordova",
+  "lat": 37.881282,
+  "lon": -4.774858,
+  "osm": "https://www.openstreetmap.org/node/12960998348"
+ },
+ {
+  "id": "cordova_museo_archeologico",
+  "nome": "Museo Archeologico",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Cordova",
+  "lat": 37.88196,
+  "lon": -4.778135,
+  "osm": "https://www.openstreetmap.org/node/13071186031"
+ },
+ {
+  "id": "cordova_chiese_fernandine",
+  "nome": "Chiese fernandine",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Cordova",
+  "lat": 37.888562,
+  "lon": -4.768865,
+  "osm": "https://www.openstreetmap.org/way/96116159"
+ },
+ {
+  "id": "cordova_caballerizas_reales",
+  "nome": "Caballerizas Reales",
+  "tipo": "altro",
+  "icona": "✨",
+  "tipi": [
+   "altro"
+  ],
+  "zona": "Cordova",
+  "lat": 37.876538,
+  "lon": -4.783202,
+  "osm": "https://www.openstreetmap.org/relation/5408271"
+ },
+ {
+  "id": "cordova_castillo_de_almodovar",
+  "nome": "Castillo de Almodóvar",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cordova",
+  "lat": 37.807416,
+  "lon": -5.023834,
+  "osm": "https://www.openstreetmap.org/way/184730606"
+ },
+ {
+  "id": "cordova_fuente_del_rey",
+  "nome": "Fuente del Rey",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cordova",
+  "lat": 37.43552,
+  "lon": -4.197016,
+  "osm": "https://www.openstreetmap.org/way/487136809"
+ },
+ {
+  "id": "cordova_barrio_de_la_villa_e_balcon_del_adarve",
+  "nome": "Barrio de la Villa e Balcón del Adarve",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Cordova",
+  "lat": 37.438287,
+  "lon": -4.190252,
+  "osm": "https://www.openstreetmap.org/node/4365494492"
+ },
+ {
+  "id": "cordova_castello",
+  "nome": "Castello",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cordova",
+  "lat": 37.439716,
+  "lon": -4.193063,
+  "osm": "https://www.openstreetmap.org/relation/7833441"
+ },
+ {
+  "id": "cordova_iglesia_de_la_asuncion",
+  "nome": "Iglesia de la Asunción",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Cordova",
+  "lat": 37.439627,
+  "lon": -4.191643,
+  "osm": "https://www.openstreetmap.org/way/234567013"
+ },
+ {
+  "id": "cordova_carnicerias_reales",
+  "nome": "Carnicerías Reales",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cordova",
+  "lat": 37.440026,
+  "lon": -4.193409,
+  "osm": "https://www.openstreetmap.org/relation/7833440"
+ },
+ {
+  "id": "cordova_museo_niceto_alcala_zamora",
+  "nome": "Museo Niceto Alcalá-Zamora",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Cordova",
+  "lat": 37.437027,
+  "lon": -4.194995,
+  "osm": "https://www.openstreetmap.org/node/2417757950"
+ },
+ {
+  "id": "cordova_cueva_de_los_murcielagos",
+  "nome": "Cueva de los Murciélagos",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Cordova",
+  "lat": 37.541981,
+  "lon": -4.303994,
+  "osm": "https://www.openstreetmap.org/node/1262577007"
+ },
+ {
+  "id": "cordova_castello_palazzo",
+  "nome": "Castello-palazzo",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cordova",
+  "lat": 37.543899,
+  "lon": -4.316655,
+  "osm": "https://www.openstreetmap.org/node/1262612581"
+ },
+ {
+  "id": "cordova_canon_del_bailon",
+  "nome": "Cañón del Bailón",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Cordova",
+  "lat": 37.539624,
+  "lon": -4.316879,
+  "osm": "https://www.openstreetmap.org/node/6574919919"
+ },
+ {
+  "id": "donana-el-rocio_el_acebuche",
+  "nome": "El Acebuche",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Huelva",
+  "lat": 37.046574,
+  "lon": -6.565964,
+  "osm": "https://www.openstreetmap.org/way/176649210"
+ },
+ {
+  "id": "donana-el-rocio_la_rocina",
+  "nome": "La Rocina",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Huelva",
+  "lat": 37.123801,
+  "lon": -6.496547,
+  "osm": "https://www.openstreetmap.org/way/222325270"
+ },
+ {
+  "id": "donana-el-rocio_palacio_del_acebron",
+  "nome": "Palacio del Acebrón",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Huelva",
+  "lat": 37.145161,
+  "lon": -6.548468,
+  "osm": "https://www.openstreetmap.org/node/1871358593"
+ },
+ {
+  "id": "donana-el-rocio_cuesta_maneli",
+  "nome": "Cuesta Maneli",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Huelva",
+  "lat": 37.069755,
+  "lon": -6.688024,
+  "osm": "https://www.openstreetmap.org/relation/3997334"
+ },
+ {
+  "id": "donana-el-rocio_santuario_della_vergine_del_rocio",
+  "nome": "Santuario della Vergine del Rocío",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Huelva",
+  "lat": 37.130708,
+  "lon": -6.484735,
+  "osm": "https://www.openstreetmap.org/way/35585757"
+ },
+ {
+  "id": "donana-el-rocio_almonte",
+  "nome": "Almonte",
+  "tipo": "altro",
+  "icona": "✨",
+  "tipi": [
+   "altro"
+  ],
+  "zona": "Huelva",
+  "lat": 37.133797,
+  "lon": -6.481183,
+  "osm": "https://www.openstreetmap.org/node/248483798"
+ },
+ {
+  "id": "granada_alhambra_e_generalife",
+  "nome": "Alhambra e Generalife",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Granada",
+  "lat": 37.176055,
+  "lon": -3.58811,
+  "osm": "https://www.openstreetmap.org/way/92528618"
+ },
+ {
+  "id": "granada_albaicin_e_mirador_de_san_nicolas",
+  "nome": "Albaicín e Mirador de San Nicolás",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Granada",
+  "lat": 37.181041,
+  "lon": -3.592662,
+  "osm": "https://www.openstreetmap.org/node/1213321729"
+ },
+ {
+  "id": "granada_sacromonte_e_le_case_grotta",
+  "nome": "Sacromonte e le case-grotta",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Granada",
+  "lat": 37.18313,
+  "lon": -3.584321,
+  "osm": "https://www.openstreetmap.org/node/2816220886"
+ },
+ {
+  "id": "granada_abadia_del_sacromonte",
+  "nome": "Abadía del Sacromonte",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Granada",
+  "lat": 37.183174,
+  "lon": -3.5771,
+  "osm": "https://www.openstreetmap.org/way/24375721"
+ },
+ {
+  "id": "granada_catedral_de_granada",
+  "nome": "Catedral de Granada",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Granada",
+  "lat": 37.17646,
+  "lon": -3.599214,
+  "osm": "https://www.openstreetmap.org/way/124069145"
+ },
+ {
+  "id": "granada_capilla_real",
+  "nome": "Capilla Real",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Granada",
+  "lat": 37.176296,
+  "lon": -3.598565,
+  "osm": "https://www.openstreetmap.org/relation/20774141"
+ },
+ {
+  "id": "granada_monasterio_de_la_cartuja",
+  "nome": "Monasterio de la Cartuja",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Granada",
+  "lat": 37.191992,
+  "lon": -3.599299,
+  "osm": "https://www.openstreetmap.org/relation/5429567"
+ },
+ {
+  "id": "granada_monasterio_de_san_jeronimo",
+  "nome": "Monasterio de San Jerónimo",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Granada",
+  "lat": 37.179174,
+  "lon": -3.604618,
+  "osm": "https://www.openstreetmap.org/relation/10371110"
+ },
+ {
+  "id": "granada_corral_del_carbon_e_alcaiceria",
+  "nome": "Corral del Carbón e Alcaicería",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Granada",
+  "lat": 37.174906,
+  "lon": -3.597881,
+  "osm": "https://www.openstreetmap.org/relation/2788286"
+ },
+ {
+  "id": "granada_el_banuelo_dar_al_horra_e_casa_horno_de_oro",
+  "nome": "El Bañuelo, Dar al-Horra e Casa Horno de Oro",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Granada",
+  "lat": 37.178451,
+  "lon": -3.592985,
+  "osm": "https://www.openstreetmap.org/way/182781541"
+ },
+ {
+  "id": "granada_silla_del_moro_e_torres_bermejas",
+  "nome": "Silla del Moro e Torres Bermejas",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Granada",
+  "lat": 37.178362,
+  "lon": -3.583848,
+  "osm": "https://www.openstreetmap.org/way/223074706"
+ },
+ {
+  "id": "granada_realejo",
+  "nome": "Realejo",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Granada",
+  "lat": 37.172883,
+  "lon": -3.592315,
+  "osm": "https://www.openstreetmap.org/node/8801066092"
+ },
+ {
+  "id": "granada_huerta_de_san_vicente",
+  "nome": "Huerta de San Vicente",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Granada",
+  "lat": 37.170618,
+  "lon": -3.609364,
+  "osm": "https://www.openstreetmap.org/way/120728821"
+ },
+ {
+  "id": "granada_parque_de_las_ciencias",
+  "nome": "Parque de las Ciencias",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Granada",
+  "lat": 37.162701,
+  "lon": -3.605758,
+  "osm": "https://www.openstreetmap.org/way/24479691"
+ },
+ {
+  "id": "granada_museo_de_bellas_artes",
+  "nome": "Museo de Bellas Artes",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Granada",
+  "lat": 37.176929,
+  "lon": -3.589678,
+  "osm": "https://www.openstreetmap.org/node/1351215450"
+ },
+ {
+  "id": "granada_museo_arqueologico_casa_de_castril",
+  "nome": "Museo Arqueológico (Casa de Castril)",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Granada",
+  "lat": 37.178689,
+  "lon": -3.591648,
+  "osm": "https://www.openstreetmap.org/node/13584658940"
+ },
+ {
+  "id": "granada_pampaneira",
+  "nome": "Pampaneira",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Granada",
+  "lat": 36.939964,
+  "lon": -3.361546,
+  "osm": "https://www.openstreetmap.org/node/280101886",
+  "approssimato": true
+ },
+ {
+  "id": "granada_bubion",
+  "nome": "Bubión",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Granada",
+  "lat": 36.948854,
+  "lon": -3.357005,
+  "osm": "https://www.openstreetmap.org/relation/347441",
+  "approssimato": true
+ },
+ {
+  "id": "granada_capileira",
+  "nome": "Capileira",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Granada",
+  "lat": 36.961356,
+  "lon": -3.358558,
+  "osm": "https://www.openstreetmap.org/node/33350836",
+  "approssimato": true
+ },
+ {
+  "id": "granada_trevelez",
+  "nome": "Trevélez",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Granada",
+  "lat": 37.002398,
+  "lon": -3.266599,
+  "osm": "https://www.openstreetmap.org/relation/342608",
+  "approssimato": true
+ },
+ {
+  "id": "granada_lanjaron",
+  "nome": "Lanjarón",
+  "tipo": "altro",
+  "icona": "✨",
+  "tipi": [
+   "altro"
+  ],
+  "zona": "Granada",
+  "lat": 36.920545,
+  "lon": -3.491254,
+  "osm": "https://www.openstreetmap.org/way/1531961954"
+ },
+ {
+  "id": "granada_pradollano_e_la_stazione_sciistica",
+  "nome": "Pradollano e la stazione sciistica",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Granada",
+  "lat": 37.094331,
+  "lon": -3.39909,
+  "osm": "https://www.openstreetmap.org/node/2495264248"
+ },
+ {
+  "id": "granada_mulhacen_3_479_m_e_veleta",
+  "nome": "Mulhacén (3.479 m) e Veleta",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Granada",
+  "lat": 37.000749,
+  "lon": -3.262905,
+  "osm": "https://www.openstreetmap.org/node/9563267898"
+ },
+ {
+  "id": "granada_barrio_de_cuevas_e_cueva_museo",
+  "nome": "Barrio de Cuevas e Cueva Museo",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Granada",
+  "lat": 37.294839,
+  "lon": -3.142305,
+  "osm": "https://www.openstreetmap.org/node/5870934433"
+ },
+ {
+  "id": "granada_catedral_de_guadix",
+  "nome": "Catedral de Guadix",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Granada",
+  "lat": 37.301234,
+  "lon": -3.13618,
+  "osm": "https://www.openstreetmap.org/way/239180756"
+ },
+ {
+  "id": "granada_alcazaba_e_teatro_romano_di_acci",
+  "nome": "Alcazaba e teatro romano di Acci",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Granada",
+  "lat": 37.298667,
+  "lon": -3.137423,
+  "osm": "https://www.openstreetmap.org/way/620842024"
+ },
+ {
+  "id": "granada_gorafe",
+  "nome": "Gorafe",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Granada",
+  "lat": 37.516978,
+  "lon": -3.047638,
+  "osm": "https://www.openstreetmap.org/relation/344684",
+  "approssimato": true
+ },
+ {
+  "id": "granada_salobrena_e_il_castello",
+  "nome": "Salobreña e il castello",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Granada",
+  "lat": 36.743741,
+  "lon": -3.589412,
+  "osm": "https://www.openstreetmap.org/way/300244730"
+ },
+ {
+  "id": "granada_almunecar",
+  "nome": "Almuñécar",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Granada",
+  "lat": 36.73066,
+  "lon": -3.692642,
+  "osm": "https://www.openstreetmap.org/way/408659717"
+ },
+ {
+  "id": "granada_la_herradura",
+  "nome": "La Herradura",
+  "tipo": "spiaggia",
+  "icona": "🏖️",
+  "tipi": [
+   "spiaggia"
+  ],
+  "zona": "Granada",
+  "lat": 36.734552,
+  "lon": -3.737933,
+  "osm": "https://www.openstreetmap.org/node/888968727"
+ },
+ {
+  "id": "huelva_museo_de_huelva",
+  "nome": "Museo de Huelva",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Huelva",
+  "lat": 37.254994,
+  "lon": -6.943592,
+  "osm": "https://www.openstreetmap.org/node/3352130974"
+ },
+ {
+  "id": "huelva_casa_colon_e_spazio_del_legado_britanico",
+  "nome": "Casa Colón e Spazio del Legado Británico",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Huelva",
+  "lat": 37.255475,
+  "lon": -6.946503,
+  "osm": "https://www.openstreetmap.org/way/115515722"
+ },
+ {
+  "id": "huelva_barrio_reina_victoria",
+  "nome": "Barrio Reina Victoria",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Huelva",
+  "lat": 37.255195,
+  "lon": -6.938882,
+  "osm": "https://www.openstreetmap.org/way/1119591143"
+ },
+ {
+  "id": "huelva_santuario_de_la_cinta",
+  "nome": "Santuario de la Cinta",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Huelva",
+  "lat": 37.277977,
+  "lon": -6.944367,
+  "osm": "https://www.openstreetmap.org/way/715694993"
+ },
+ {
+  "id": "huelva_marismas_del_odiel",
+  "nome": "Marismas del Odiel",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Huelva",
+  "lat": 37.252277,
+  "lon": -6.968797,
+  "osm": "https://www.openstreetmap.org/node/2428325879"
+ },
+ {
+  "id": "huelva_mercado_del_carmen",
+  "nome": "Mercado del Carmen",
+  "tipo": "mercato",
+  "icona": "🛒",
+  "tipi": [
+   "mercato"
+  ],
+  "zona": "Huelva",
+  "lat": 37.254813,
+  "lon": -6.955745,
+  "osm": "https://www.openstreetmap.org/node/2428333463"
+ },
+ {
+  "id": "huelva_monasterio_de_la_rabida",
+  "nome": "Monasterio de La Rábida",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Huelva",
+  "lat": 37.207564,
+  "lon": -6.926212,
+  "osm": "https://www.openstreetmap.org/way/205028699"
+ },
+ {
+  "id": "huelva_muelle_de_las_carabelas",
+  "nome": "Muelle de las Carabelas",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Huelva",
+  "lat": 37.211488,
+  "lon": -6.928082,
+  "osm": "https://www.openstreetmap.org/way/169851971"
+ },
+ {
+  "id": "huelva_palos_de_la_frontera",
+  "nome": "Palos de la Frontera",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Huelva",
+  "lat": 37.230603,
+  "lon": -6.891992,
+  "osm": "https://www.openstreetmap.org/way/237128694"
+ },
+ {
+  "id": "huelva_moguer_casa_museo_zenobia_y_juan_ramon_jimenez",
+  "nome": "Moguer, Casa Museo Zenobia y Juan Ramón Jiménez",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Huelva",
+  "lat": 37.276205,
+  "lon": -6.837002,
+  "osm": "https://www.openstreetmap.org/way/409118453"
+ },
+ {
+  "id": "huelva_moguer_monasterio_de_santa_clara",
+  "nome": "Moguer, Monasterio de Santa Clara",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Huelva",
+  "lat": 37.275933,
+  "lon": -6.839212,
+  "osm": "https://www.openstreetmap.org/relation/13169665"
+ },
+ {
+  "id": "huelva_gruta_de_las_maravillas",
+  "nome": "Gruta de las Maravillas",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Huelva",
+  "lat": 37.891056,
+  "lon": -6.565865,
+  "osm": "https://www.openstreetmap.org/node/1313415635"
+ },
+ {
+  "id": "huelva_castello_e_chiesa_prioral",
+  "nome": "Castello e chiesa prioral",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Huelva",
+  "lat": 37.889818,
+  "lon": -6.562623,
+  "osm": "https://www.openstreetmap.org/way/112758208"
+ },
+ {
+  "id": "huelva_museo_del_jamon",
+  "nome": "Museo del Jamón",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Huelva",
+  "lat": 37.893351,
+  "lon": -6.564733,
+  "osm": "https://www.openstreetmap.org/relation/6008110"
+ },
+ {
+  "id": "huelva_pena_de_arias_montano",
+  "nome": "Peña de Arias Montano",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Huelva",
+  "lat": 37.87765,
+  "lon": -6.668093,
+  "osm": "https://www.openstreetmap.org/node/2200332135"
+ },
+ {
+  "id": "huelva_almonaster_la_real",
+  "nome": "Almonaster la Real",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Huelva",
+  "lat": 37.870412,
+  "lon": -6.787079,
+  "osm": "https://www.openstreetmap.org/relation/15740044"
+ },
+ {
+  "id": "huelva_jabugo_e_il_prosciutto",
+  "nome": "Jabugo e il prosciutto",
+  "tipo": "cantina",
+  "icona": "🍷",
+  "tipi": [
+   "cantina"
+  ],
+  "zona": "Huelva",
+  "lat": 37.916805,
+  "lon": -6.729161,
+  "osm": "https://www.openstreetmap.org/relation/343973",
+  "approssimato": true
+ },
+ {
+  "id": "huelva_linares_de_la_sierra",
+  "nome": "Linares de la Sierra",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Huelva",
+  "lat": 37.879589,
+  "lon": -6.621067,
+  "osm": "https://www.openstreetmap.org/relation/347723",
+  "approssimato": true
+ },
+ {
+  "id": "huelva_parque_minero_de_riotinto",
+  "nome": "Parque Minero de Riotinto",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Huelva",
+  "lat": 37.693728,
+  "lon": -6.596662,
+  "osm": "https://www.openstreetmap.org/way/206716004",
+  "approssimato": true
+ },
+ {
+  "id": "huelva_niebla",
+  "nome": "Niebla",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Huelva",
+  "lat": 37.362279,
+  "lon": -6.678445,
+  "osm": "https://www.openstreetmap.org/way/226155853"
+ },
+ {
+  "id": "huelva_dolmen_de_soto",
+  "nome": "Dolmen de Soto",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Huelva",
+  "lat": 37.352159,
+  "lon": -6.751504,
+  "osm": "https://www.openstreetmap.org/way/677846302"
+ },
+ {
+  "id": "jaen_cattedrale_dell_asuncion",
+  "nome": "Cattedrale dell'Asunción",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Jaén",
+  "lat": 37.765053,
+  "lon": -3.789808,
+  "osm": "https://www.openstreetmap.org/way/298693393"
+ },
+ {
+  "id": "jaen_bagni_arabi_palacio_de_villardompardo",
+  "nome": "Bagni arabi (Palacio de Villardompardo)",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Jaén",
+  "lat": 37.771017,
+  "lon": -3.79397,
+  "osm": "https://www.openstreetmap.org/node/7810749070"
+ },
+ {
+  "id": "jaen_castello_di_santa_catalina",
+  "nome": "Castello di Santa Catalina",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Jaén",
+  "lat": 37.767465,
+  "lon": -3.79927,
+  "osm": "https://www.openstreetmap.org/way/109864994"
+ },
+ {
+  "id": "jaen_museo_ibero",
+  "nome": "Museo Íbero",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Jaén",
+  "lat": 37.776155,
+  "lon": -3.790157,
+  "osm": "https://www.openstreetmap.org/way/237852793"
+ },
+ {
+  "id": "jaen_plaza_vazquez_de_molina",
+  "nome": "Plaza Vázquez de Molina",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Jaén",
+  "lat": 38.007636,
+  "lon": -3.368238,
+  "osm": "https://www.openstreetmap.org/way/925789072"
+ },
+ {
+  "id": "jaen_sacra_capilla_del_salvador",
+  "nome": "Sacra Capilla del Salvador",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Jaén",
+  "lat": 38.008154,
+  "lon": -3.36647,
+  "osm": "https://www.openstreetmap.org/relation/10975099"
+ },
+ {
+  "id": "jaen_sinagoga_del_agua",
+  "nome": "Sinagoga del Agua",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Jaén",
+  "lat": 38.010002,
+  "lon": -3.368886,
+  "osm": "https://www.openstreetmap.org/node/7380723143"
+ },
+ {
+  "id": "jaen_san_pablo",
+  "nome": "San Pablo",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Jaén",
+  "lat": 38.009915,
+  "lon": -3.367618,
+  "osm": "https://www.openstreetmap.org/way/98937530"
+ },
+ {
+  "id": "jaen_hospital_de_santiago",
+  "nome": "Hospital de Santiago",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Jaén",
+  "lat": 38.012254,
+  "lon": -3.37645,
+  "osm": "https://www.openstreetmap.org/relation/3951539"
+ },
+ {
+  "id": "jaen_torreon_del_portillo_de_santo_cristo",
+  "nome": "Torreón del Portillo de Santo Cristo",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Jaén",
+  "lat": 38.008231,
+  "lon": -3.372615,
+  "osm": "https://www.openstreetmap.org/way/756780248"
+ },
+ {
+  "id": "jaen_centro_olivar_y_aceite",
+  "nome": "Centro Olivar y Aceite",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Jaén",
+  "lat": 38.011477,
+  "lon": -3.369174,
+  "osm": "https://www.openstreetmap.org/way/294894547"
+ },
+ {
+  "id": "jaen_museo_di_san_juan_de_la_cruz",
+  "nome": "Museo di San Juan de la Cruz",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Jaén",
+  "lat": 38.009603,
+  "lon": -3.365887,
+  "osm": "https://www.openstreetmap.org/node/2435523597"
+ },
+ {
+  "id": "jaen_museo_archeologico",
+  "nome": "Museo Archeologico",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Jaén",
+  "lat": 38.010466,
+  "lon": -3.368093,
+  "osm": "https://www.openstreetmap.org/way/542251038"
+ },
+ {
+  "id": "jaen_cattedrale",
+  "nome": "Cattedrale",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Jaén",
+  "lat": 37.98996,
+  "lon": -3.469029,
+  "osm": "https://www.openstreetmap.org/relation/1546651"
+ },
+ {
+  "id": "jaen_palacio_de_jabalquinto",
+  "nome": "Palacio de Jabalquinto",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Jaén",
+  "lat": 37.991276,
+  "lon": -3.468893,
+  "osm": "https://www.openstreetmap.org/relation/1576387"
+ },
+ {
+  "id": "jaen_plaza_del_populo",
+  "nome": "Plaza del Pópulo",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Jaén",
+  "lat": 37.991625,
+  "lon": -3.470417,
+  "osm": "https://www.openstreetmap.org/way/112191191"
+ },
+ {
+  "id": "jaen_plaza_de_santa_maria",
+  "nome": "Plaza de Santa María",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Jaén",
+  "lat": 37.990432,
+  "lon": -3.468978,
+  "osm": "https://www.openstreetmap.org/relation/9869905"
+ },
+ {
+  "id": "jaen_santa_cruz",
+  "nome": "Santa Cruz",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Jaén",
+  "lat": 37.991357,
+  "lon": -3.468066,
+  "osm": "https://www.openstreetmap.org/way/108863412"
+ },
+ {
+  "id": "jaen_paseo_de_las_murallas_paseo_antonio_machado",
+  "nome": "Paseo de las Murallas (Paseo Antonio Machado)",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Jaén",
+  "lat": 37.987026,
+  "lon": -3.474149,
+  "osm": "https://www.openstreetmap.org/way/103216056"
+ },
+ {
+  "id": "jaen_museo_de_la_cultura_del_olivo_hacienda_la_laguna",
+  "nome": "Museo de la Cultura del Olivo, Hacienda La Laguna",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Jaén",
+  "lat": 37.945338,
+  "lon": -3.567014,
+  "osm": "https://www.openstreetmap.org/way/101374881"
+ },
+ {
+  "id": "jaen_plaza_de_santa_maria_e_rovine_della_chiesa",
+  "nome": "Plaza de Santa María e rovine della chiesa",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Jaén",
+  "lat": 37.90856,
+  "lon": -2.999782,
+  "osm": "https://www.openstreetmap.org/way/273206803"
+ },
+ {
+  "id": "jaen_boveda_del_rio_cerezuelo",
+  "nome": "Bóveda del río Cerezuelo",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Jaén",
+  "lat": 37.907941,
+  "lon": -2.999783,
+  "osm": "https://www.openstreetmap.org/node/7921170385"
+ },
+ {
+  "id": "jaen_castillo_de_la_yedra",
+  "nome": "Castillo de la Yedra",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Jaén",
+  "lat": 37.907804,
+  "lon": -3.001107,
+  "osm": "https://www.openstreetmap.org/relation/3664662"
+ },
+ {
+  "id": "jaen_balcon_de_zabaleta",
+  "nome": "Balcón de Zabaleta",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Jaén",
+  "lat": 37.909757,
+  "lon": -3.001397,
+  "osm": "https://www.openstreetmap.org/node/2761799806"
+ },
+ {
+  "id": "jaen_castello_de_la_iruela",
+  "nome": "Castello de La Iruela",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Jaén",
+  "lat": 37.920946,
+  "lon": -2.990084,
+  "osm": "https://www.openstreetmap.org/relation/3670349"
+ },
+ {
+  "id": "jaen_mirador_puerto_de_las_palomas",
+  "nome": "Mirador Puerto de las Palomas",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Jaén",
+  "lat": 37.94091,
+  "lon": -2.93908,
+  "osm": "https://www.openstreetmap.org/node/3431353971"
+ },
+ {
+  "id": "jaen_nacimiento_del_guadalquivir_e_puente_de_las_herr",
+  "nome": "Nacimiento del Guadalquivir e Puente de las Herrerías",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Jaén",
+  "lat": 37.83911,
+  "lon": -2.973963,
+  "osm": "https://www.openstreetmap.org/node/2795008820"
+ },
+ {
+  "id": "jaen_cueva_del_agua_de_tiscar",
+  "nome": "Cueva del Agua de Tíscar",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Jaén",
+  "lat": 37.768142,
+  "lon": -3.023785,
+  "osm": "https://www.openstreetmap.org/node/9732481317"
+ },
+ {
+  "id": "malaga_alcazaba",
+  "nome": "Alcazaba",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Málaga",
+  "lat": 36.721008,
+  "lon": -4.415918,
+  "osm": "https://www.openstreetmap.org/way/436786724"
+ },
+ {
+  "id": "malaga_castillo_de_gibralfaro",
+  "nome": "Castillo de Gibralfaro",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Málaga",
+  "lat": 36.72339,
+  "lon": -4.411821,
+  "osm": "https://www.openstreetmap.org/way/403541689"
+ },
+ {
+  "id": "malaga_teatro_romano",
+  "nome": "Teatro Romano",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Málaga",
+  "lat": 36.721273,
+  "lon": -4.416831,
+  "osm": "https://www.openstreetmap.org/relation/9932909"
+ },
+ {
+  "id": "malaga_museo_picasso_malaga",
+  "nome": "Museo Picasso Málaga",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Málaga",
+  "lat": 36.721551,
+  "lon": -4.418282,
+  "osm": "https://www.openstreetmap.org/relation/12123064"
+ },
+ {
+  "id": "malaga_cattedrale_la_manquita",
+  "nome": "Cattedrale (*La Manquita*)",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Málaga",
+  "lat": 36.720179,
+  "lon": -4.419405,
+  "osm": "https://www.openstreetmap.org/way/1015333951"
+ },
+ {
+  "id": "malaga_museo_carmen_thyssen",
+  "nome": "Museo Carmen Thyssen",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Málaga",
+  "lat": 36.721596,
+  "lon": -4.42289,
+  "osm": "https://www.openstreetmap.org/way/900776866"
+ },
+ {
+  "id": "malaga_centre_pompidou_malaga",
+  "nome": "Centre Pompidou Málaga",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Málaga",
+  "lat": 36.719038,
+  "lon": -4.413261,
+  "osm": "https://www.openstreetmap.org/way/581332756"
+ },
+ {
+  "id": "malaga_casa_natal_de_picasso",
+  "nome": "Casa Natal de Picasso",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Málaga",
+  "lat": 36.724073,
+  "lon": -4.417559,
+  "osm": "https://www.openstreetmap.org/way/705117680"
+ },
+ {
+  "id": "malaga_museo_de_malaga",
+  "nome": "Museo de Málaga",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Málaga",
+  "lat": 36.719972,
+  "lon": -4.417158,
+  "osm": "https://www.openstreetmap.org/way/34474171"
+ },
+ {
+  "id": "malaga_mercado_central_de_atarazanas",
+  "nome": "Mercado Central de Atarazanas",
+  "tipo": "mercato",
+  "icona": "🛒",
+  "tipi": [
+   "mercato"
+  ],
+  "zona": "Málaga",
+  "lat": 36.718408,
+  "lon": -4.424061,
+  "osm": "https://www.openstreetmap.org/way/404636182"
+ },
+ {
+  "id": "malaga_jardin_botanico_historico_la_concepcion",
+  "nome": "Jardín Botánico-Histórico La Concepción",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Málaga",
+  "lat": 36.762463,
+  "lon": -4.426552,
+  "osm": "https://www.openstreetmap.org/way/68349645"
+ },
+ {
+  "id": "malaga_teleferico",
+  "nome": "Teleférico",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Málaga",
+  "lat": 36.6077,
+  "lon": -4.549647,
+  "osm": "https://www.openstreetmap.org/way/19745391"
+ },
+ {
+  "id": "malaga_centro_storico_e_miradores",
+  "nome": "Centro storico e miradores",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Málaga",
+  "lat": 36.595866,
+  "lon": -4.640396,
+  "osm": "https://www.openstreetmap.org/way/292039270"
+ },
+ {
+  "id": "malaga_ermita_de_la_virgen_de_la_pena",
+  "nome": "Ermita de la Virgen de la Peña",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Málaga",
+  "lat": 36.595528,
+  "lon": -4.635597,
+  "osm": "https://www.openstreetmap.org/way/587003810"
+ },
+ {
+  "id": "malaga_carromato_de_max",
+  "nome": "Carromato de Max",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Málaga",
+  "lat": 36.595194,
+  "lon": -4.637314,
+  "osm": "https://www.openstreetmap.org/way/337371873"
+ },
+ {
+  "id": "malaga_plaza_de_toros",
+  "nome": "Plaza de Toros",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Málaga",
+  "lat": 36.593705,
+  "lon": -4.639197,
+  "osm": "https://www.openstreetmap.org/way/26720260"
+ },
+ {
+  "id": "malaga_plaza_de_los_naranjos",
+  "nome": "Plaza de los Naranjos",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Málaga",
+  "lat": 36.510233,
+  "lon": -4.884986,
+  "osm": "https://www.openstreetmap.org/way/48167457"
+ },
+ {
+  "id": "malaga_museo_del_grabado_espanol_contemporaneo",
+  "nome": "Museo del Grabado Español Contemporáneo",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Málaga",
+  "lat": 36.510236,
+  "lon": -4.882938,
+  "osm": "https://www.openstreetmap.org/relation/12926734"
+ },
+ {
+  "id": "malaga_cueva_de_nerja",
+  "nome": "Cueva de Nerja",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Málaga",
+  "lat": 36.76175,
+  "lon": -3.844843,
+  "osm": "https://www.openstreetmap.org/node/2481346642"
+ },
+ {
+  "id": "malaga_balcon_de_europa",
+  "nome": "Balcón de Europa",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Málaga",
+  "lat": 36.744266,
+  "lon": -3.875396,
+  "osm": "https://www.openstreetmap.org/node/2816634858"
+ },
+ {
+  "id": "malaga_maro_e_i_suoi_acantilados",
+  "nome": "Maro e i suoi acantilados",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Málaga",
+  "lat": 36.753703,
+  "lon": -3.833825,
+  "osm": "https://www.openstreetmap.org/way/83146787"
+ },
+ {
+  "id": "malaga_el_ingenio_palacio_de_los_condes",
+  "nome": "El Ingenio (Palacio de los Condes)",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Málaga",
+  "lat": 36.791449,
+  "lon": -3.894811,
+  "osm": "https://www.openstreetmap.org/way/243265379"
+ },
+ {
+  "id": "malaga_museo_arqueologico_casa_del_apero",
+  "nome": "Museo Arqueológico, Casa del Apero",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Málaga",
+  "lat": 36.790378,
+  "lon": -3.894707,
+  "osm": "https://www.openstreetmap.org/node/9611078518"
+ },
+ {
+  "id": "malaga_dolmen_di_menga_e_viera",
+  "nome": "Dolmen di Menga e Viera",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Málaga",
+  "lat": 37.02434,
+  "lon": -4.546991,
+  "osm": "https://www.openstreetmap.org/relation/21363495"
+ },
+ {
+  "id": "malaga_tholos_de_el_romeral",
+  "nome": "Tholos de El Romeral",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Málaga",
+  "lat": 37.034435,
+  "lon": -4.534719,
+  "osm": "https://www.openstreetmap.org/way/242194759"
+ },
+ {
+  "id": "malaga_alcazaba_e_real_colegiata_de_santa_maria",
+  "nome": "Alcazaba e Real Colegiata de Santa María",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Málaga",
+  "lat": 37.014436,
+  "lon": -4.557772,
+  "osm": "https://www.openstreetmap.org/way/495226025"
+ },
+ {
+  "id": "malaga_el_torcal_de_antequera",
+  "nome": "El Torcal de Antequera",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Málaga",
+  "lat": 36.961079,
+  "lon": -4.558487,
+  "osm": "https://www.openstreetmap.org/node/13285315601"
+ },
+ {
+  "id": "ronda-pueblos-blancos_puente_nuevo_e_gola_del_tajo",
+  "nome": "Puente Nuevo e gola del Tajo",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.740715,
+  "lon": -5.165877,
+  "osm": "https://www.openstreetmap.org/way/910570368"
+ },
+ {
+  "id": "ronda-pueblos-blancos_camino_del_desfiladero_del_tajo",
+  "nome": "Camino del Desfiladero del Tajo",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.739216,
+  "lon": -5.167239,
+  "osm": "https://www.openstreetmap.org/node/11841677676"
+ },
+ {
+  "id": "ronda-pueblos-blancos_plaza_de_toros_e_real_maestranza",
+  "nome": "Plaza de Toros e Real Maestranza",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.742356,
+  "lon": -5.16709,
+  "osm": "https://www.openstreetmap.org/way/199092232"
+ },
+ {
+  "id": "ronda-pueblos-blancos_banos_arabes",
+  "nome": "Baños Árabes",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.738988,
+  "lon": -5.16271,
+  "osm": "https://www.openstreetmap.org/relation/21277853"
+ },
+ {
+  "id": "ronda-pueblos-blancos_palacio_de_mondragon",
+  "nome": "Palacio de Mondragón",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.737578,
+  "lon": -5.166787,
+  "osm": "https://www.openstreetmap.org/way/1014570136"
+ },
+ {
+  "id": "ronda-pueblos-blancos_casa_del_rey_moro_e_la_mina_de_agua",
+  "nome": "Casa del Rey Moro e la Mina de Agua",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.739839,
+  "lon": -5.164298,
+  "osm": "https://www.openstreetmap.org/way/352905314"
+ },
+ {
+  "id": "ronda-pueblos-blancos_santa_maria_la_mayor",
+  "nome": "Santa María la Mayor",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.737484,
+  "lon": -5.165365,
+  "osm": "https://www.openstreetmap.org/way/109976523"
+ },
+ {
+  "id": "ronda-pueblos-blancos_mura_e_puerta_de_almocabar",
+  "nome": "Mura e Puerta de Almocábar",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.7346,
+  "lon": -5.164494,
+  "osm": "https://www.openstreetmap.org/node/5682618286"
+ },
+ {
+  "id": "ronda-pueblos-blancos_cueva_de_la_pileta_benaojan",
+  "nome": "Cueva de la Pileta, Benaoján",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.691232,
+  "lon": -5.269992,
+  "osm": "https://www.openstreetmap.org/node/417107069"
+ },
+ {
+  "id": "ronda-pueblos-blancos_plaza_de_espana_e_centro",
+  "nome": "Plaza de España e centro",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.758323,
+  "lon": -5.365897,
+  "osm": "https://www.openstreetmap.org/way/96558047"
+ },
+ {
+  "id": "ronda-pueblos-blancos_puerto_de_las_palomas",
+  "nome": "Puerto de las Palomas",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.797524,
+  "lon": -5.382592,
+  "osm": "https://www.openstreetmap.org/node/5832707362"
+ },
+ {
+  "id": "ronda-pueblos-blancos_parco_naturale_sierra_de_grazalema",
+  "nome": "Parco Naturale Sierra de Grazalema",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.757596,
+  "lon": -5.511367,
+  "osm": "https://www.openstreetmap.org/node/965933273"
+ },
+ {
+  "id": "ronda-pueblos-blancos_plaza_e_chiesa_di_santa_maria_de_la_mesa",
+  "nome": "Plaza e chiesa di Santa María de la Mesa",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.840641,
+  "lon": -5.390547,
+  "osm": "https://www.openstreetmap.org/way/55263705"
+ },
+ {
+  "id": "ronda-pueblos-blancos_embalse_de_zahara_el_gastor",
+  "nome": "Embalse de Zahara-El Gastor",
+  "tipo": "altro",
+  "icona": "✨",
+  "tipi": [
+   "altro"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.832512,
+  "lon": -5.36632,
+  "osm": "https://www.openstreetmap.org/relation/19424712"
+ },
+ {
+  "id": "ronda-pueblos-blancos_castello_e_museo_la_cilla",
+  "nome": "Castello e museo La Cilla",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.935842,
+  "lon": -5.267207,
+  "osm": "https://www.openstreetmap.org/way/255816129"
+ },
+ {
+  "id": "ronda-pueblos-blancos_iglesia_de_la_encarnacion",
+  "nome": "Iglesia de la Encarnación",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.758935,
+  "lon": -5.365654,
+  "osm": "https://www.openstreetmap.org/way/198580885"
+ },
+ {
+  "id": "ronda-pueblos-blancos_santuario_de_los_remedios",
+  "nome": "Santuario de los Remedios",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.926483,
+  "lon": -5.240537,
+  "osm": "https://www.openstreetmap.org/way/548028835"
+ },
+ {
+  "id": "ronda-pueblos-blancos_plaza_del_cabildo_e_balcon_de_la_pena_nueva",
+  "nome": "Plaza del Cabildo e Balcón de la Peña Nueva",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.747975,
+  "lon": -5.806574,
+  "osm": "https://www.openstreetmap.org/way/1206993095"
+ },
+ {
+  "id": "ronda-pueblos-blancos_basilica_de_santa_maria_de_la_asuncion",
+  "nome": "Basílica de Santa María de la Asunción",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.74834,
+  "lon": -5.806365,
+  "osm": "https://www.openstreetmap.org/way/978820882"
+ },
+ {
+  "id": "ronda-pueblos-blancos_iglesia_de_san_pedro",
+  "nome": "Iglesia de San Pedro",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.746979,
+  "lon": -5.804189,
+  "osm": "https://www.openstreetmap.org/way/978820897"
+ },
+ {
+  "id": "ronda-pueblos-blancos_castillo_ducal",
+  "nome": "Castillo Ducal",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.748186,
+  "lon": -5.807187,
+  "osm": "https://www.openstreetmap.org/way/481451963"
+ },
+ {
+  "id": "siviglia_real_alcazar",
+  "nome": "Real Alcázar",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.38321,
+  "lon": -5.990183,
+  "osm": "https://www.openstreetmap.org/way/22747187"
+ },
+ {
+  "id": "siviglia_cattedrale_e_giralda",
+  "nome": "Cattedrale e Giralda",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.385915,
+  "lon": -5.993141,
+  "osm": "https://www.openstreetmap.org/relation/5641600"
+ },
+ {
+  "id": "siviglia_archivo_general_de_indias",
+  "nome": "Archivo General de Indias",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.384713,
+  "lon": -5.993042,
+  "osm": "https://www.openstreetmap.org/way/18536017"
+ },
+ {
+  "id": "siviglia_barrio_de_santa_cruz",
+  "nome": "Barrio de Santa Cruz",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.38623,
+  "lon": -5.99163,
+  "osm": "https://www.openstreetmap.org/node/4383576392"
+ },
+ {
+  "id": "siviglia_casa_de_salinas",
+  "nome": "Casa de Salinas",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.387016,
+  "lon": -5.989634,
+  "osm": "https://www.openstreetmap.org/node/4539309891"
+ },
+ {
+  "id": "siviglia_hospital_de_la_caridad",
+  "nome": "Hospital de la Caridad",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.384082,
+  "lon": -5.995231,
+  "osm": "https://www.openstreetmap.org/relation/2884360"
+ },
+ {
+  "id": "siviglia_torre_del_oro",
+  "nome": "Torre del Oro",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.382403,
+  "lon": -5.996316,
+  "osm": "https://www.openstreetmap.org/way/28112279"
+ },
+ {
+  "id": "siviglia_plaza_de_toros_de_la_real_maestranza",
+  "nome": "Plaza de Toros de la Real Maestranza",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.385924,
+  "lon": -5.999212,
+  "osm": "https://www.openstreetmap.org/way/406432856"
+ },
+ {
+  "id": "siviglia_setas_de_sevilla_metropol_parasol",
+  "nome": "Setas de Sevilla (Metropol Parasol)",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.393119,
+  "lon": -5.991853,
+  "osm": "https://www.openstreetmap.org/way/138602581"
+ },
+ {
+  "id": "siviglia_iglesia_del_salvador",
+  "nome": "Iglesia del Salvador",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.390067,
+  "lon": -5.992687,
+  "osm": "https://www.openstreetmap.org/way/18546585"
+ },
+ {
+  "id": "siviglia_casa_de_pilatos",
+  "nome": "Casa de Pilatos",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.390239,
+  "lon": -5.987249,
+  "osm": "https://www.openstreetmap.org/relation/2912100"
+ },
+ {
+  "id": "siviglia_palacio_de_las_duenas",
+  "nome": "Palacio de las Dueñas",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.395381,
+  "lon": -5.989412,
+  "osm": "https://www.openstreetmap.org/way/37532394"
+ },
+ {
+  "id": "siviglia_palacio_de_la_condesa_de_lebrija",
+  "nome": "Palacio de la Condesa de Lebrija",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.389954,
+  "lon": -5.993269,
+  "osm": "https://www.openstreetmap.org/node/7265892390"
+ },
+ {
+  "id": "siviglia_museo_de_bellas_artes",
+  "nome": "Museo de Bellas Artes",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.392416,
+  "lon": -6.000013,
+  "osm": "https://www.openstreetmap.org/relation/6252947"
+ },
+ {
+  "id": "siviglia_basilica_de_la_macarena",
+  "nome": "Basílica de la Macarena",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.397495,
+  "lon": -5.979963,
+  "osm": "https://www.openstreetmap.org/way/66390631"
+ },
+ {
+  "id": "siviglia_basilica_del_gran_poder",
+  "nome": "Basílica del Gran Poder",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.397176,
+  "lon": -5.996149,
+  "osm": "https://www.openstreetmap.org/way/119859349"
+ },
+ {
+  "id": "siviglia_san_luis_de_los_franceses",
+  "nome": "San Luis de los Franceses",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.398361,
+  "lon": -5.988269,
+  "osm": "https://www.openstreetmap.org/way/68695391"
+ },
+ {
+  "id": "siviglia_plaza_de_espana",
+  "nome": "Plaza de España",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.376903,
+  "lon": -5.98565,
+  "osm": "https://www.openstreetmap.org/relation/4468922"
+ },
+ {
+  "id": "siviglia_parque_de_maria_luisa_e_plaza_de_america",
+  "nome": "Parque de María Luisa e Plaza de América",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.374771,
+  "lon": -5.988794,
+  "osm": "https://www.openstreetmap.org/way/19394336"
+ },
+ {
+  "id": "siviglia_monasterio_de_la_cartuja_caac",
+  "nome": "Monasterio de la Cartuja – CAAC",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.398382,
+  "lon": -6.007597,
+  "osm": "https://www.openstreetmap.org/relation/1650454"
+ },
+ {
+  "id": "siviglia_puente_de_isabel_ii_puente_de_triana",
+  "nome": "Puente de Isabel II (Puente de Triana)",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.386278,
+  "lon": -6.002431,
+  "osm": "https://www.openstreetmap.org/way/236420470"
+ },
+ {
+  "id": "siviglia_mercado_de_triana",
+  "nome": "Mercado de Triana",
+  "tipo": "mercato",
+  "icona": "🛒",
+  "tipi": [
+   "mercato"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.38575,
+  "lon": -6.00355,
+  "osm": "https://www.openstreetmap.org/way/696646033"
+ },
+ {
+  "id": "siviglia_castillo_de_san_jorge",
+  "nome": "Castillo de San Jorge",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.385718,
+  "lon": -6.003167,
+  "osm": "https://www.openstreetmap.org/node/844175401"
+ },
+ {
+  "id": "siviglia_centro_ceramica_triana",
+  "nome": "Centro Cerámica Triana",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.385548,
+  "lon": -6.004647,
+  "osm": "https://www.openstreetmap.org/node/4878565237"
+ },
+ {
+  "id": "siviglia_parroquia_de_santa_ana",
+  "nome": "Parroquia de Santa Ana",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.382857,
+  "lon": -6.000474,
+  "osm": "https://www.openstreetmap.org/way/182735290"
+ },
+ {
+  "id": "siviglia_capilla_de_los_marineros",
+  "nome": "Capilla de los Marineros",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.38407,
+  "lon": -6.00103,
+  "osm": "https://www.openstreetmap.org/way/706244141"
+ },
+ {
+  "id": "siviglia_conjunto_arqueologico_de_italica",
+  "nome": "Conjunto Arqueológico de Itálica",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.441904,
+  "lon": -6.045319,
+  "osm": "https://www.openstreetmap.org/way/48747073"
+ },
+ {
+  "id": "siviglia_monasterio_de_san_isidoro_del_campo",
+  "nome": "Monasterio de San Isidoro del Campo",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.433737,
+  "lon": -6.036592,
+  "osm": "https://www.openstreetmap.org/way/93493442"
+ },
+ {
+  "id": "siviglia_necropolis_romana",
+  "nome": "Necrópolis Romana",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.468597,
+  "lon": -5.651374,
+  "osm": "https://www.openstreetmap.org/way/251227340"
+ },
+ {
+  "id": "siviglia_santa_maria_de_la_asuncion",
+  "nome": "Santa María de la Asunción",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.473363,
+  "lon": -5.637252,
+  "osm": "https://www.openstreetmap.org/relation/3109604"
+ },
+ {
+  "id": "siviglia_puerta_de_cordoba",
+  "nome": "Puerta de Córdoba",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.47627,
+  "lon": -5.633598,
+  "osm": "https://www.openstreetmap.org/way/269810443"
+ },
+ {
+  "id": "siviglia_colegiata_de_osuna",
+  "nome": "Colegiata de Osuna",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.237458,
+  "lon": -5.100831,
+  "osm": "https://www.openstreetmap.org/way/65753674"
+ },
+ {
+  "id": "siviglia_monasterio_de_la_encarnacion",
+  "nome": "Monasterio de la Encarnación",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.238376,
+  "lon": -5.10068,
+  "osm": "https://www.openstreetmap.org/way/623799235"
+ },
+ {
+  "id": "siviglia_el_coto_las_canteras",
+  "nome": "El Coto Las Canteras",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.243779,
+  "lon": -5.099124,
+  "osm": "https://www.openstreetmap.org/way/345057199"
+ },
+ {
+  "id": "siviglia_plaza_de_toros_e_museo_de_osuna",
+  "nome": "Plaza de Toros e Museo de Osuna",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.242142,
+  "lon": -5.108272,
+  "osm": "https://www.openstreetmap.org/way/1118396848"
+ },
+ {
+  "id": "siviglia_museo_historico_municipal_palacio_de_benameji",
+  "nome": "Museo Histórico Municipal, Palacio de Benamejí",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.539419,
+  "lon": -5.07997,
+  "osm": "https://www.openstreetmap.org/way/248639158"
+ },
+ {
+  "id": "siviglia_plaza_de_espana_el_salon",
+  "nome": "Plaza de España («El Salón»)",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.541155,
+  "lon": -5.079263,
+  "osm": "https://www.openstreetmap.org/way/258765840"
+ },
+ {
+  "id": "siviglia_palacio_de_penaflor",
+  "nome": "Palacio de Peñaflor",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.540899,
+  "lon": -5.076982,
+  "osm": "https://www.openstreetmap.org/relation/3473223"
+ }
+]
