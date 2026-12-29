@@ -128,7 +128,7 @@ function scheda(p) {
   apri(`${img}<h2>${p.icona} ${esc(p.nome)}</h2><div class="meta">${esc(TIPI[p.tipo].split(" ").slice(1).join(" "))} · ${esc(p.zona)}${dist(p)}</div>${p.indirizzo ? `<div class="meta">📍 ${esc(p.indirizzo)}</div>` : ""}${nota}
     <div class="btns">${p.bot ? '<button class="btn primary" id="b-bot">📖 Apri nel bot</button>' : ""}${p.notion ? '<button class="btn" id="b-not">📝 Apri su Notion</button>' : ""}</div>
     <div class="btns"><button class="btn" id="b-nav">🧭 Portami qui</button></div>${btnT}
-    ${cred}${t && t.fonte ? `<div class="credit">Traccia: <a href="${esc(t.fonte)}" target="_blank" rel="noopener">Wikiloc</a></div>` : ""}${t || !p.osm ? "" : `<div class="credit">Posizione: <a href="${esc(p.osm)}" target="_blank" rel="noopener">${p.osm.includes("wikidata") ? "Wikidata" : "OpenStreetMap"}</a></div>`}`);
+    ${cred}${t && t.fonte ? `<div class="credit">Traccia: <a href="${esc(t.fonte)}" target="_blank" rel="noopener">Wikiloc</a></div>` : ""}${t || !p.osm ? "" : `<div class="credit">Posizione: <a href="${esc(p.osm)}" target="_blank" rel="noopener">${p.osm.includes("wikidata") ? "Wikidata" : p.osm.includes("wikipedia") ? "Wikipedia" : p.osm.includes("repsol") ? "Guía Repsol" : "OpenStreetMap"}</a></div>`}`);
   if (p.bot) document.getElementById("b-bot").onclick = () => vaiLink(p.bot, true);
   if (p.notion) document.getElementById("b-not").onclick = () => vaiLink(p.notion, false);
   if (t && t.linea) {

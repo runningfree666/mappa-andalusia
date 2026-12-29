@@ -13,6 +13,19 @@
   "osm": "https://www.openstreetmap.org/way/27018547"
  },
  {
+  "id": "almeria_refugios_de_la_guerra_civil",
+  "nome": "Refugios de la Guerra Civil",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Almería",
+  "lat": 36.841553,
+  "lon": -2.464684,
+  "osm": "https://www.openstreetmap.org/node/8893291979"
+ },
+ {
   "id": "almeria_catedral_de_la_encarnacion",
   "nome": "Catedral de la Encarnación",
   "tipo": "religioso",
@@ -667,6 +680,20 @@
   "osm": "https://www.openstreetmap.org/node/9917385855"
  },
  {
+  "id": "cadice_castillo_de_las_almadrabas",
+  "nome": "Castillo de las Almadrabas",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cadice",
+  "lat": 36.136266,
+  "lon": -5.846158,
+  "osm": "https://www.openstreetmap.org/way/285129845",
+  "approssimato": true
+ },
+ {
   "id": "cadice_canos_de_meca_e_capo_trafalgar",
   "nome": "Caños de Meca e capo Trafalgar",
   "tipo": "spiaggia",
@@ -1202,6 +1229,20 @@
   "approssimato": true
  },
  {
+  "id": "donana-el-rocio_centro_ornitologico_francisco_bernis",
+  "nome": "Centro Ornitologico Francisco Bernis",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Huelva",
+  "lat": 37.128223,
+  "lon": -6.482727,
+  "osm": "https://www.openstreetmap.org/way/35582550",
+  "approssimato": true
+ },
+ {
   "id": "donana-el-rocio_almonte",
   "nome": "Almonte",
   "tipo": "altro",
@@ -1623,6 +1664,19 @@
   "osm": "https://www.openstreetmap.org/node/888968727"
  },
  {
+  "id": "huelva_molo_della_rio_tinto_company",
+  "nome": "Molo della Rio Tinto Company",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Huelva",
+  "lat": 37.249759,
+  "lon": -6.959117,
+  "osm": "https://www.openstreetmap.org/way/43201800"
+ },
+ {
   "id": "huelva_museo_de_huelva",
   "nome": "Museo de Huelva",
   "tipo": "museo",
@@ -1977,6 +2031,19 @@
   "osm": "https://www.openstreetmap.org/relation/10975099"
  },
  {
+  "id": "jaen_basilica_di_santa_maria_de_los_reales_alcazares",
+  "nome": "Basilica di Santa María de los Reales Alcázares",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Jaén",
+  "lat": 38.00706,
+  "lon": -3.368371,
+  "osm": "https://www.openstreetmap.org/relation/10384910"
+ },
+ {
   "id": "jaen_sinagoga_del_agua",
   "nome": "Sinagoga del Agua",
   "tipo": "religioso",
@@ -2068,6 +2135,19 @@
   "osm": "https://www.openstreetmap.org/node/2435523597"
  },
  {
+  "id": "jaen_alfareria_paco_tito",
+  "nome": "Alfarería Paco Tito",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Jaén",
+  "lat": 38.012441,
+  "lon": -3.36429,
+  "osm": "https://www.openstreetmap.org/node/2435715927"
+ },
+ {
   "id": "jaen_museo_archeologico",
   "nome": "Museo Archeologico",
   "tipo": "museo",
@@ -2105,6 +2185,20 @@
   "lat": 37.991276,
   "lon": -3.468893,
   "osm": "https://www.openstreetmap.org/relation/1576387"
+ },
+ {
+  "id": "jaen_antigua_universidad",
+  "nome": "Antigua Universidad",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Jaén",
+  "lat": 37.991841,
+  "lon": -3.468969,
+  "osm": "https://www.openstreetmap.org/way/114804540",
+  "approssimato": true
  },
  {
   "id": "jaen_plaza_del_populo",
@@ -2261,6 +2355,32 @@
   "lat": 37.83911,
   "lon": -2.973963,
   "osm": "https://www.openstreetmap.org/node/2795008820"
+ },
+ {
+  "id": "jaen_centro_torre_del_vinagre",
+  "nome": "Centro Torre del Vinagre",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Jaén",
+  "lat": 38.014033,
+  "lon": -2.872852,
+  "osm": "https://www.openstreetmap.org/way/243806698"
+ },
+ {
+  "id": "jaen_parque_de_fauna_collado_del_almendral",
+  "nome": "Parque de Fauna Collado del Almendral",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Jaén",
+  "lat": 38.090464,
+  "lon": -2.813914,
+  "osm": "https://www.openstreetmap.org/way/366250961"
  },
  {
   "id": "jaen_cueva_del_agua_de_tiscar",
@@ -2432,6 +2552,19 @@
   "osm": "https://www.openstreetmap.org/way/19745391"
  },
  {
+  "id": "malaga_stupa_dell_illuminazione",
+  "nome": "Stupa dell'Illuminazione",
+  "tipo": "religioso",
+  "icona": "⛪",
+  "tipi": [
+   "religioso"
+  ],
+  "zona": "Málaga",
+  "lat": 36.588156,
+  "lon": -4.581191,
+  "osm": "https://www.openstreetmap.org/way/299305682"
+ },
+ {
   "id": "malaga_centro_storico_e_miradores",
   "nome": "Centro storico e miradores",
   "tipo": "quartiere",
@@ -2560,6 +2693,20 @@
   "lat": 36.753703,
   "lon": -3.833825,
   "osm": "https://www.openstreetmap.org/way/83146787"
+ },
+ {
+  "id": "malaga_barribarto_il_quartiere_moresco",
+  "nome": "Barribarto, il quartiere moresco",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Málaga",
+  "lat": 36.791477,
+  "lon": -3.895608,
+  "osm": "https://www.openstreetmap.org/node/9611078520",
+  "approssimato": true
  },
  {
   "id": "malaga_el_ingenio_palacio_de_los_condes",
@@ -2839,6 +2986,20 @@
   "osm": "https://www.wikidata.org/wiki/Q97616344"
  },
  {
+  "id": "ronda-pueblos-blancos_mirador_del_carmen",
+  "nome": "Mirador del Carmen",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.863035,
+  "lon": -5.179858,
+  "osm": "https://www.openstreetmap.org/way/224792337",
+  "approssimato": true
+ },
+ {
   "id": "ronda-pueblos-blancos_plaza_de_espana_e_centro",
   "nome": "Plaza de España e centro",
   "tipo": "quartiere",
@@ -2850,6 +3011,19 @@
   "lat": 36.758323,
   "lon": -5.365897,
   "osm": "https://www.openstreetmap.org/way/96558047"
+ },
+ {
+  "id": "ronda-pueblos-blancos_museo_textil_fabbrica_di_mantas",
+  "nome": "Museo textil, fabbrica di mantas",
+  "tipo": "museo",
+  "icona": "🖼️",
+  "tipi": [
+   "museo"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.760225,
+  "lon": -5.368304,
+  "osm": "https://www.guiarepsol.com/es/fichas/museo/museo-de-la-artesania-textil-de-grazalema-15556/"
  },
  {
   "id": "ronda-pueblos-blancos_puerto_de_las_palomas",
@@ -3126,6 +3300,19 @@
   "osm": "https://www.openstreetmap.org/way/138602581"
  },
  {
+  "id": "siviglia_antiquarium",
+  "nome": "Antiquarium",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.393119,
+  "lon": -5.991853,
+  "osm": "https://www.openstreetmap.org/way/138602581"
+ },
+ {
   "id": "siviglia_iglesia_del_salvador",
   "nome": "Iglesia del Salvador",
   "tipo": "religioso",
@@ -3347,6 +3534,20 @@
   "osm": "https://www.openstreetmap.org/way/706244141"
  },
  {
+  "id": "siviglia_corrales_de_vecinos",
+  "nome": "Corrales de vecinos",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.386904,
+  "lon": -6.006702,
+  "osm": "https://www.openstreetmap.org/relation/16237857",
+  "approssimato": true
+ },
+ {
   "id": "siviglia_calle_betis",
   "nome": "Calle Betis",
   "tipo": "panorama",
@@ -3452,6 +3653,19 @@
   "osm": "https://www.openstreetmap.org/way/65753674"
  },
  {
+  "id": "siviglia_antigua_universidad",
+  "nome": "Antigua Universidad",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.237745,
+  "lon": -5.099616,
+  "osm": "https://es.wikipedia.org/wiki/Universidad_de_Osuna"
+ },
+ {
   "id": "siviglia_monasterio_de_la_encarnacion",
   "nome": "Monasterio de la Encarnación",
   "tipo": "religioso",
@@ -3516,6 +3730,19 @@
   "lat": 37.539419,
   "lon": -5.07997,
   "osm": "https://www.openstreetmap.org/way/248639158"
+ },
+ {
+  "id": "siviglia_le_torri_barocche",
+  "nome": "Le torri barocche",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.541878,
+  "lon": -5.077483,
+  "osm": "https://www.openstreetmap.org/relation/4007977"
  },
  {
   "id": "siviglia_plaza_de_espana_el_salon",
