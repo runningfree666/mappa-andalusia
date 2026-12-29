@@ -78,6 +78,19 @@
   "osm": "https://www.openstreetmap.org/node/1242378377"
  },
  {
+  "id": "almeria_los_millares",
+  "nome": "Los Millares",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Almería",
+  "lat": 36.96261,
+  "lon": -2.52164,
+  "osm": "https://www.wikidata.org/wiki/Q1579766"
+ },
+ {
   "id": "almeria_faro_de_cabo_de_gata_e_arrecife_de_las_sirenas",
   "nome": "Faro de Cabo de Gata e Arrecife de las Sirenas",
   "tipo": "panorama",
@@ -117,6 +130,20 @@
   "osm": "https://www.openstreetmap.org/way/1293627102"
  },
  {
+  "id": "almeria_mirador_de_la_amatista_e_la_isleta_del_moro",
+  "nome": "Mirador de la Amatista e La Isleta del Moro",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Almería",
+  "lat": 36.81436,
+  "lon": -2.05233,
+  "osm": "https://www.wikidata.org/wiki/Q5963917",
+  "approssimato": true
+ },
+ {
   "id": "almeria_cortijo_del_fraile",
   "nome": "Cortijo del Fraile",
   "tipo": "monumento",
@@ -128,6 +155,20 @@
   "lat": 36.865565,
   "lon": -2.074837,
   "osm": "https://www.openstreetmap.org/way/41251365"
+ },
+ {
+  "id": "almeria_il_borgo_e_i_ceramisti",
+  "nome": "Il borgo e i ceramisti",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Almería",
+  "lat": 36.96583,
+  "lon": -2.20667,
+  "osm": "https://www.wikidata.org/wiki/Q1110355",
+  "approssimato": true
  },
  {
   "id": "almeria_atalaya_e_plaza_del_mercado",
@@ -219,6 +260,20 @@
   "lat": 37.092083,
   "lon": -2.107449,
   "osm": "https://www.openstreetmap.org/node/5271843572"
+ },
+ {
+  "id": "almeria_geoda_di_pulpi",
+  "nome": "Geoda di Pulpí",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Almería",
+  "lat": 37.38174,
+  "lon": -1.70197,
+  "osm": "https://www.wikidata.org/wiki/Q8963794",
+  "approssimato": true
  },
  {
   "id": "almeria_mojacar_pueblo",
@@ -403,6 +458,19 @@
   "osm": "https://www.openstreetmap.org/way/184309421"
  },
  {
+  "id": "cadice_real_escuela_andaluza_del_arte_ecuestre",
+  "nome": "Real Escuela Andaluza del Arte Ecuestre",
+  "tipo": "altro",
+  "icona": "✨",
+  "tipi": [
+   "altro"
+  ],
+  "zona": "Cadice",
+  "lat": 36.69346,
+  "lon": -6.13799,
+  "osm": "https://www.wikidata.org/wiki/Q1753534"
+ },
+ {
   "id": "cadice_alcazar",
   "nome": "Alcázar",
   "tipo": "monumento",
@@ -531,6 +599,20 @@
   "lat": 36.610231,
   "lon": -6.212556,
   "osm": "https://www.openstreetmap.org/way/1411638448"
+ },
+ {
+  "id": "cadice_ribera_del_marisco",
+  "nome": "Ribera del Marisco",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Cadice",
+  "lat": 36.59899,
+  "lon": -6.223357,
+  "osm": "https://www.openstreetmap.org/way/29451687",
+  "approssimato": true
  },
  {
   "id": "cadice_centro_murato",
@@ -804,6 +886,20 @@
   "lat": 37.875627,
   "lon": -4.77659,
   "osm": "https://www.openstreetmap.org/way/94126687"
+ },
+ {
+  "id": "cordova_palacio_de_viana",
+  "nome": "Palacio de Viana",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Cordova",
+  "lat": 37.888667,
+  "lon": -4.774318,
+  "osm": "https://www.openstreetmap.org/node/7920207908",
+  "approssimato": true
  },
  {
   "id": "cordova_juderia_e_calleja_de_las_flores",
@@ -1090,6 +1186,20 @@
   "lat": 37.130708,
   "lon": -6.484735,
   "osm": "https://www.openstreetmap.org/way/35585757"
+ },
+ {
+  "id": "donana-el-rocio_paseo_marismeno",
+  "nome": "Paseo Marismeño",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Huelva",
+  "lat": 37.128223,
+  "lon": -6.482727,
+  "osm": "https://www.openstreetmap.org/way/35582550",
+  "approssimato": true
  },
  {
   "id": "donana-el-rocio_almonte",
@@ -1445,6 +1555,19 @@
   "lat": 37.298667,
   "lon": -3.137423,
   "osm": "https://www.openstreetmap.org/way/620842024"
+ },
+ {
+  "id": "granada_castello_di_la_calahorra",
+  "nome": "Castello di La Calahorra",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Granada",
+  "lat": 37.18334,
+  "lon": -3.06541,
+  "osm": "https://www.wikidata.org/wiki/Q1049198"
  },
  {
   "id": "granada_gorafe",
@@ -1906,6 +2029,19 @@
   "osm": "https://www.openstreetmap.org/way/756780248"
  },
  {
+  "id": "jaen_palacio_vela_de_los_cobos",
+  "nome": "Palacio Vela de los Cobos",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Jaén",
+  "lat": 38.00895,
+  "lon": -3.36911,
+  "osm": "https://www.wikidata.org/wiki/Q9054412"
+ },
+ {
   "id": "jaen_centro_olivar_y_aceite",
   "nome": "Centro Olivar y Aceite",
   "tipo": "museo",
@@ -2361,6 +2497,19 @@
   "osm": "https://www.openstreetmap.org/way/48167457"
  },
  {
+  "id": "malaga_mura_del_castello",
+  "nome": "Mura del castello",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Málaga",
+  "lat": 36.51136,
+  "lon": -4.88387,
+  "osm": "https://www.wikidata.org/wiki/Q5696382"
+ },
+ {
   "id": "malaga_museo_del_grabado_espanol_contemporaneo",
   "nome": "Museo del Grabado Español Contemporáneo",
   "tipo": "museo",
@@ -2439,6 +2588,19 @@
   "osm": "https://www.openstreetmap.org/node/9611078518"
  },
  {
+  "id": "malaga_castillo_de_lizar",
+  "nome": "Castillo de Lízar",
+  "tipo": "archeologia",
+  "icona": "🏺",
+  "tipi": [
+   "archeologia"
+  ],
+  "zona": "Málaga",
+  "lat": 36.79392,
+  "lon": -3.89627,
+  "osm": "https://www.wikidata.org/wiki/Q67330309"
+ },
+ {
   "id": "malaga_dolmen_di_menga_e_viera",
   "nome": "Dolmen di Menga e Viera",
   "tipo": "archeologia",
@@ -2489,6 +2651,20 @@
   "lat": 36.961079,
   "lon": -4.558487,
   "osm": "https://www.openstreetmap.org/node/13285315601"
+ },
+ {
+  "id": "malaga_caminito_del_rey",
+  "nome": "Caminito del Rey",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Málaga",
+  "lat": 36.91583,
+  "lon": -4.77278,
+  "osm": "https://www.wikidata.org/wiki/Q857763",
+  "approssimato": true
  },
  {
   "id": "ronda-pueblos-blancos_puente_nuevo_e_gola_del_tajo",
@@ -2595,6 +2771,20 @@
   "osm": "https://www.openstreetmap.org/node/5682618286"
  },
  {
+  "id": "ronda-pueblos-blancos_alameda_del_tajo_e_mirador_de_ronda",
+  "nome": "Alameda del Tajo e Mirador de Ronda",
+  "tipo": "natura",
+  "icona": "🌳",
+  "tipi": [
+   "natura"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.743768,
+  "lon": -5.167231,
+  "osm": "https://www.openstreetmap.org/node/13184767725",
+  "approssimato": true
+ },
+ {
   "id": "ronda-pueblos-blancos_cueva_de_la_pileta_benaojan",
   "nome": "Cueva de la Pileta, Benaoján",
   "tipo": "natura",
@@ -2606,6 +2796,47 @@
   "lat": 36.691232,
   "lon": -5.269992,
   "osm": "https://www.openstreetmap.org/node/417107069"
+ },
+ {
+  "id": "ronda-pueblos-blancos_calle_cuevas_del_sol",
+  "nome": "Calle Cuevas del Sol",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.861865,
+  "lon": -5.177919,
+  "osm": "https://www.openstreetmap.org/way/222346123",
+  "approssimato": true
+ },
+ {
+  "id": "ronda-pueblos-blancos_calle_cuevas_de_la_sombra",
+  "nome": "Calle Cuevas de la Sombra",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.861769,
+  "lon": -5.178126,
+  "osm": "https://www.openstreetmap.org/way/1177576395",
+  "approssimato": true
+ },
+ {
+  "id": "ronda-pueblos-blancos_torreon_del_castello",
+  "nome": "Torreón del castello",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.86409,
+  "lon": -5.18106,
+  "osm": "https://www.wikidata.org/wiki/Q97616344"
  },
  {
   "id": "ronda-pueblos-blancos_plaza_de_espana_e_centro",
@@ -2645,6 +2876,20 @@
   "lat": 36.757596,
   "lon": -5.511367,
   "osm": "https://www.openstreetmap.org/node/965933273"
+ },
+ {
+  "id": "ronda-pueblos-blancos_castello_e_torre_del_homenaje",
+  "nome": "Castello e Torre del Homenaje",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Ronda e Pueblos Blancos",
+  "lat": 36.837264,
+  "lon": -5.390015,
+  "osm": "https://www.openstreetmap.org/way/501376023",
+  "approssimato": true
  },
  {
   "id": "ronda-pueblos-blancos_plaza_e_chiesa_di_santa_maria_de_la_mesa",
@@ -3102,6 +3347,20 @@
   "osm": "https://www.openstreetmap.org/way/706244141"
  },
  {
+  "id": "siviglia_calle_betis",
+  "nome": "Calle Betis",
+  "tipo": "panorama",
+  "icona": "🌄",
+  "tipi": [
+   "panorama"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.383296,
+  "lon": -5.999693,
+  "osm": "https://www.openstreetmap.org/way/444286271",
+  "approssimato": true
+ },
+ {
   "id": "siviglia_conjunto_arqueologico_de_italica",
   "nome": "Conjunto Arqueológico de Itálica",
   "tipo": "archeologia",
@@ -3139,6 +3398,19 @@
   "lat": 37.468597,
   "lon": -5.651374,
   "osm": "https://www.openstreetmap.org/way/251227340"
+ },
+ {
+  "id": "siviglia_alcazar_de_la_puerta_de_sevilla",
+  "nome": "Alcázar de la Puerta de Sevilla",
+  "tipo": "monumento",
+  "icona": "🏰",
+  "tipi": [
+   "monumento"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.47128,
+  "lon": -5.64108,
+  "osm": "https://www.wikidata.org/wiki/Q43138980"
  },
  {
   "id": "siviglia_santa_maria_de_la_asuncion",
@@ -3217,6 +3489,20 @@
   "lat": 37.242142,
   "lon": -5.108272,
   "osm": "https://www.openstreetmap.org/way/1118396848"
+ },
+ {
+  "id": "siviglia_calle_san_pedro",
+  "nome": "Calle San Pedro",
+  "tipo": "quartiere",
+  "icona": "🏘️",
+  "tipi": [
+   "quartiere"
+  ],
+  "zona": "Siviglia",
+  "lat": 37.239171,
+  "lon": -5.106436,
+  "osm": "https://www.openstreetmap.org/way/140065313",
+  "approssimato": true
  },
  {
   "id": "siviglia_museo_historico_municipal_palacio_de_benameji",
